@@ -120,7 +120,6 @@
     (ok claim-id)
   )
 )
-
 ;; Claim Review
 (define-public (approve-claim (claim-id uint))
   (let
