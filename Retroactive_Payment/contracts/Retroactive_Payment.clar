@@ -164,7 +164,6 @@
     (ok true)
   )
 )
-
 ;; Payment Processing
 (define-public (process-payment (claim-id uint))
   (let
