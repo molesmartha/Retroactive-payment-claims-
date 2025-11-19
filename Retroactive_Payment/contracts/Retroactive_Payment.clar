@@ -78,7 +78,6 @@
     (ok amount)
   )
 )
-
 ;; Claim Submission
 (define-public (submit-claim (amount uint) (reason (string-ascii 256)))
   (let
