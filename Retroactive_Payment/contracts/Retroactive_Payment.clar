@@ -46,7 +46,6 @@
   { approver: principal }
   { is-active: bool }
 )
-
 ;; Authorization Functions
 (define-read-only (is-contract-owner)
   (is-eq tx-sender contract-owner)
